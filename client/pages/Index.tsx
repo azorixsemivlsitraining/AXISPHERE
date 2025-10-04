@@ -10,6 +10,7 @@ import PricingSection from "@/components/PricingSection";
 import ContactSection from "@/components/ContactSection";
 import BrandLogo from "@/components/BrandLogo";
 import FAQSection from "@/components/FAQSection";
+import MetaPresetsSection from "@/components/MetaPresetsSection";
 
 export default function Index() {
   return (
@@ -37,6 +38,9 @@ export default function Index() {
 
       {/* Blog Section */}
       <BlogSection />
+
+      {/* SEO Meta Library */}
+      <MetaPresetsSection />
 
       {/* FAQ Section */}
       <FAQSection />
