@@ -1,4 +1,5 @@
 import Navigation from "@/components/Navigation";
+import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
 import ServicesSection from "@/components/ServicesSection";
 import CaseStudiesSection from "@/components/CaseStudiesSection";
@@ -8,6 +9,7 @@ import BlogSection from "@/components/BlogSection";
 import PricingSection from "@/components/PricingSection";
 import ContactSection from "@/components/ContactSection";
 import BrandLogo from "@/components/BrandLogo";
+import FAQSection from "@/components/FAQSection";
 
 export default function Index() {
   return (
@@ -35,6 +37,9 @@ export default function Index() {
 
       {/* Blog Section */}
       <BlogSection />
+
+      {/* FAQ Section */}
+      <FAQSection />
 
       {/* Contact Section */}
       <ContactSection />
@@ -128,6 +133,14 @@ export default function Index() {
                     className="hover:text-gold-400 transition-colors"
                   >
                     Contact
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#faq"
+                    className="hover:text-gold-400 transition-colors"
+                  >
+                    FAQ
                   </a>
                 </li>
               </ul>
