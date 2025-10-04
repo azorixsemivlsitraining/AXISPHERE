@@ -3,7 +3,10 @@ import { motion } from "framer-motion";
 
 export default function MetaPresetsSection() {
   return (
-    <section id="seo-library" className="py-24 bg-secondary/40 dark:bg-luxury-950/60">
+    <section
+      id="seo-library"
+      className="py-24 bg-secondary/40 dark:bg-luxury-950/60"
+    >
       <div className="container mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
